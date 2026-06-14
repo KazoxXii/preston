@@ -19,12 +19,12 @@ function showWaitingModal() {
 // Redirection vers PayPal.me
 document.getElementById('paypal-btn').addEventListener('click', function() {
     showWaitingModal();
-    window.location.href = 'https://paypal.me/KazoxXiii/15EUR';
+    window.location.href = 'https://paypal.me/celineguinier/15EUR';
 });
 
 document.getElementById('paypal-btn-2').addEventListener('click', function() {
     showWaitingModal();
-    window.location.href = 'https://paypal.me/KazoxXiii/15EUR';
+    window.location.href = 'https://paypal.me/celineguinier/15EUR';
 });
 
 // Smooth scrolling pour les liens de navigation
